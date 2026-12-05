@@ -1,20 +1,53 @@
-<<<<<<< HEAD
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Professional Portfolio
 
-Currently, two official plugins are available:
+A responsive personal portfolio built with React, Vite, and CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+This portfolio showcases my programming journey, technical skills, and software development projects.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Responsive design
+- Personal introduction
+- Technical skills section
+- Featured projects
+- Experience and learning journey
+- Contact section
+- GitHub profile integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# Polished-Portfolio-Proper-Git-Workflow
->>>>>>> fd923f717845e78e7e47f433771022b1175f983b
+## Technologies
+
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+- Git and GitHub
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/fahimaAzizi/F7-Professional-Portfolio.git
+```
+
+Open the project:
+
+```bash
+cd F7-Professional-Portfolio
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
+
+## Author
+
+GitHub: https://github.com/fahimaAzizi
