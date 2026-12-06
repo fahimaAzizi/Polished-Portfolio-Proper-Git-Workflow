@@ -263,3 +263,88 @@
   color: #38bdf8;
   margin-right: 7px;
 }
+
+/* ==============================
+   PREMIUM HERO RESPONSIVE DESIGN
+============================== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 35px;
+    padding: 85px 6%;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 5vw, 60px);
+  }
+
+  .developer-code {
+    font-size: 11px;
+    padding: 25px 18px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 650px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 75px 6%;
+    gap: 45px;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin: 0 auto;
+  }
+
+  .hero-status {
+    font-size: 9px;
+    margin-bottom: 25px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 10vw, 52px);
+    letter-spacing: -1.5px;
+  }
+
+  .hero h2 {
+    font-size: 16px;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-socials {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero-visual {
+    width: 100%;
+  }
+
+  .developer-card {
+    max-width: 430px;
+  }
+
+  .developer-code {
+    font-size: 11px;
+    padding: 25px 18px;
+    text-align: left;
+  }
+
+  .hero-tag {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+}
